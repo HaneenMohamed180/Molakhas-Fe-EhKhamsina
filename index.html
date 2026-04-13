@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Molakhas Fe EhKhamsina | منصة تبادل الملخصات الدراسية</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Molakhas<span>Fe EhKhamsina</span></div>
+            <ul class="nav-links">
+                <li><a href="#upload">ارفع ملخص</a></li>
+                <li><a href="#library">المكتبة</a></li>
+                <li><button class="btn-outline">حسابي</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="upload" class="hero container">
+            <div class="hero-content">
+                <h1>تبادل الملخصات أصبح <span class="brand">أسهل!</span></h1>
+                <p>ارفع ملخصاتك الآن وساعد زملائك، أو تصفح المكتبة لتحميل ما تحتاجه للمذاكرة.</p>
+                
+                <div class="upload-box">
+                    <input type="text" id="subjectName" placeholder="المادة (برمجة، رياضيات...)">
+                    <input type="text" id="noteTitle" placeholder="عنوان الملخص">
+                    <input type="file" id="fileInput" accept=".pdf,.doc,.docx,image/*">
+                    <button onclick="uploadStudyNote()" class="btn-primary">رفع الملخص ⬆️</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="library" class="library-section container">
+            <div class="section-header">
+                <h2>📚 ملخصات مضافة حديثاً</h2>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" onkeyup="searchNotes()" placeholder="ابحث عن مادة معينة...">
+                </div>
+            </div>
+            
+            <div id="notesLibrary" class="notes-grid">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة لـ <strong>NoteHub</strong> &copy; 2026 - مشروع منصة ملخصات تعليمية</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
